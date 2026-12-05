@@ -4,12 +4,11 @@ from pathlib import Path
 import sys
 
 FORECAST = (
-    "BTC Dec 6, 2026 UTC close: $46,600. "
-    "At $45,200 (-23% 48h, RSI 13, -0.04% funding, -$150 basis), "
-    "Sat-Sun ETF closure halts -$716M Thu exits; "
-    "short cover fills 50% (+$1,400) of $2,800 CME gap to $48k, "
-    "capped by Dec 9 FOMC hike risk. "
-    "Room ±$800; wrong below $44k on liquidations."
+    "BTC Dec 6, 2026 UTC close: $43,000. "
+    "Rejected at $44,954 after $3.6B liquidations, "
+    "Sunday books front-run Mon ETF exits (-$1.26B WTD) and Dec 9 FOMC (92% hike), "
+    "fading $44,350 -$1,350 to $43,000 Sat bids held by -0.089% 8h funding. "
+    "Room ±$800; wrong above $44,954 on a squeeze."
 )
 
 
